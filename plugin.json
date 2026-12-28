@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "shienze.chime",
+	"version": "0.1.0",
+	"title": "Chime",
+	"description": "Three short FM piano tones in the browser: a session needs you, a run failed, or an answer is ready.",
+	"requires": ["pi.sessions"]
+}
